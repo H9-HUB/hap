@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    <div id="app">
+        <input type="text" v-model="message">    input 和 message变量绑定在一起 
+            {{message}}                        组件和数据快速绑定
+    </div>-->
+
+    <!-- <div id="app">
+        <a v-bind:href="url">链接1</a>
+        <a :href="url">链接2</a>
+      	
+        <input type="text" v-model="url"></input>
+    </div> -->
+
+    <!-- <div id="app">
+        <input type="button" value="click me" v-on:click="handle()">
+        <input type="button" value="click me2" @click="handle()">
+    </div> -->
+
+    <!-- <div id="app">
+		年龄<input type="text" v-model="age">经判定为：
+        <p v-if="age <= 35">年轻人(35岁及以下)</p>
+        <p v-else-if="age >35 && age <60">中年人(36-59岁)</p>
+        <p v-else="age >60">老年人(60岁及以上)</p>
+        <br></br>
+		年龄<input type="text" v-model="age">经判定为：
+        <p v-show="age <= 35">年轻人(35岁及以下)</p>
+        <p v-show="age >35 && age <60">中年人(36-59岁)</p>
+        <p v-show="age >60">老年人(60岁及以上)</p>
+    </div> -->
+
+    <div id="app">
+        <div v-for="addr in addrs">
+           	{{addr}}
+        </div>
+        <div v-for="(index,addr) in addrs">
+            {{index}} {{addr}}
+        </div>
+    </div>
+
+</body>
+    <script src="vue.js"></script>
+    <script src="script.js"></script>
+</html>
